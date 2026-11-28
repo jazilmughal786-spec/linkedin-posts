@@ -2,7 +2,7 @@
 
 GTM Engineer | Turning leads into booked meetings with automation | n8n, HubSpot, Clay, Lemlist, Claude Code
 
-All my LinkedIn posts, newest first. Follow me on LinkedIn: https://www.linkedin.com/in/jazil-tariq-2a42ab426/
+All my LinkedIn posts, newest first. Posts that are scheduled but not live yet are at the bottom, under "Coming up on LinkedIn". Follow me on LinkedIn: https://www.linkedin.com/in/jazil-tariq-2a42ab426/
 
 ---
 
@@ -661,3 +661,618 @@ What's the first metric you look at on a Monday? Let me know in the comments.
 Want me to build this for you? Dm me build
 
 #GTMEngineering #n8n #Automation #RevOps #NoCode
+
+---
+
+## 📅 Coming up on LinkedIn
+
+These posts are scheduled to go live on LinkedIn, one every 6 hours. Times are Pakistan time (PKT).
+
+---
+
+### Speed to lead
+
+*Scheduled on LinkedIn · Mon 30 Nov, 6:00 AM PKT*
+
+A lead fills your demo form at 10:02.  
+Your rep calls at 4:30.  
+By then, they've booked a call with your competitor.
+
+Most teams don't lose leads at the top of the funnel. They lose them in the first hour.
+
+Speed to lead is one of the cheapest fixes in GTM, and one of the most ignored.
+
+What a fast setup looks like:  
+→ The form submission hits a webhook, not an inbox  
+→ The lead is enriched and routed to one named owner in seconds  
+→ That owner gets a Slack ping with the lead's company, role and what they asked for  
+→ If nobody responds in 15 minutes, it escalates to a backup
+
+No new tool is needed. Just a rule that says "this lead belongs to someone, right now."
+
+The hard part isn't the automation. It's agreeing who owns a lead at 7pm on a Friday.
+
+Two questions for you:  
+1. How long does it take your team to respond to a demo request today? Have you actually measured it?  
+2. Who owns an inbound lead that arrives outside working hours?
+
+#GTMEngineering #SpeedToLead #RevOps #SalesOps #Automation
+
+---
+
+### Building an ICP from closed deals
+
+*Scheduled on LinkedIn · Mon 30 Nov, 12:00 PM PKT*
+
+Most ICPs are written in a meeting room.  
+The good ones are written from your CRM.
+
+"Mid-market SaaS, 50 to 500 employees, US-based" sounds like a strategy. Often it's just a guess everyone agreed on.
+
+Here's a better way to build one:
+
+1. Export your last 30 to 50 closed-won deals.  
+2. Enrich them: industry, headcount, tech stack, funding, hiring activity.  
+3. Do the same for closed-lost deals.  
+4. Look for what the winners share that the losers don't.
+
+You'll usually find something nobody guessed. Maybe your best customers all use a specific CRM. Maybe they all hired a RevOps person in the last year. Maybe company size doesn't matter at all.
+
+That pattern is your real ICP. Everything else is a wish list.
+
+Then build your lead lists from that pattern, not from the guess.
+
+Questions I'd love your take on:  
+→ When did your team last check its ICP against actual closed deals?  
+→ What's one trait of your best customers that surprised you when you looked at the data?
+
+#ICP #GTMEngineering #B2BSales #Clay #RevOps
+
+---
+
+### Fake vs real personalization
+
+*Scheduled on LinkedIn · Mon 30 Nov, 6:00 PM PKT*
+
+"I saw you went to the University of Texas. Go Longhorns!"
+
+That's not personalization. That's a database field in a costume.
+
+Prospects can tell the difference in about two seconds.
+
+Fake personalization:  
+→ Mentions something true but irrelevant  
+→ Could be pasted into any email  
+→ Has nothing to do with why you're writing
+
+Real personalization:  
+→ Connects something specific about them to a problem you solve  
+→ Explains why you're writing now  
+→ Would make no sense sent to anyone else
+
+Example:  
+"Saw you're hiring two SDRs in Austin. Teams that add SDRs usually hit a wall on lead routing around month two. Here's how we fixed it for a similar team."
+
+One line. A real reason. A clear link to their situation.
+
+AI makes it easy to fake personalization at scale. It also makes it easy to do the real thing at scale, if you give it the right signal to work with.
+
+So I'm curious:  
+1. What's the worst "personalized" cold email you've ever received?  
+2. What's one signal you've seen consistently earn replies when it's used well?
+
+#ColdEmail #Personalization #Outbound #AI #GTMEngineering
+
+---
+
+### Lead scoring sales actually trusts
+
+*Scheduled on LinkedIn · Tue 1 Dec, 12:00 AM PKT*
+
+Sales reps ignore lead scores for one reason: they can't see why a lead got its score.
+
+"This lead is an 82" means nothing to a rep.  
+"82: VP title, company matches our ICP, visited pricing twice this week" means a lot.
+
+When I built a lead scoring workflow in n8n, the most useful decision wasn't the scoring formula. It was logging the reasons next to every score.
+
+What makes a score trustworthy:  
+→ It's explainable. Every point comes from a rule someone can read.  
+→ It's simple. Four or five factors beat twenty.  
+→ It respects existing data. A new import shouldn't overwrite a score a rep already acted on.  
+→ It's reviewed. Once a month, check: did high scores actually turn into meetings?
+
+If high scores don't convert better than low ones, the model is wrong, not the reps.
+
+Questions for anyone running lead scoring:  
+→ Do your reps actually use the score, or work around it?  
+→ How do you check whether your scoring model predicts anything at all?
+
+#LeadScoring #GTMEngineering #HubSpot #n8n #SalesOps
+
+---
+
+### Enrichment waterfalls
+
+*Scheduled on LinkedIn · Tue 1 Dec, 6:00 AM PKT*
+
+No single data provider finds everyone.
+
+One tool finds 60% of emails. Another finds a different 60%. Pay for both on every lead and you burn money on duplicates.
+
+That's what an enrichment waterfall solves.
+
+How it works:  
+1. Try the cheapest provider first.  
+2. If it finds a verified email, stop.  
+3. If not, try the next provider.  
+4. Repeat until you find one or run out of providers.  
+5. Verify the final email before it touches your outreach tool.
+
+You only pay the expensive providers for the leads the cheap ones missed.
+
+Clay makes this easy to build, but the idea works anywhere: n8n, Make or a simple script.
+
+The real win isn't coverage. It's knowing your cost per verified email, so you can decide if a list is even worth working.
+
+Questions:  
+→ Do you know what one verified contact actually costs your team?  
+→ What order do you run your providers in, and why?
+
+#Clay #DataEnrichment #GTMEngineering #LeadGeneration #Outbound
+
+---
+
+### What AI should never do in outbound
+
+*Scheduled on LinkedIn · Tue 1 Dec, 12:00 PM PKT*
+
+Everyone asks what AI can do in outbound.  
+I think the better question is what it should never do.
+
+My rules for AI in a GTM system:
+
+❌ Never send without a human approving, at least for the first few weeks  
+❌ Never invent a fact about the prospect, like a funding round or a quote they didn't give  
+❌ Never email someone who's already in an open deal or is a customer  
+❌ Never change CRM data without leaving a record of what it changed and why  
+❌ Never decide who gets contacted without a rule a human can read
+
+✅ Draft first lines from real signals  
+✅ Sort and summarise replies  
+✅ Clean and standardise messy data  
+✅ Flag accounts that match a pattern
+
+AI is great at speed. Guardrails are what keep that speed from becoming a very fast mistake.
+
+What I'd like to know:  
+1. What's one rule you've set for AI in your sales process that you'd never remove?  
+2. Has an AI tool ever done something in your outbound that you had to apologise for?
+
+#AI #AISDR #GTMEngineering #Outbound #SalesAutomation
+
+---
+
+### The SDR to AE handoff
+
+*Scheduled on LinkedIn · Tue 1 Dec, 6:00 PM PKT*
+
+The SDR books the meeting.  
+The AE joins the call.  
+And the first question is: "So, tell me about your company."
+
+The prospect already answered that. Twice.
+
+The handoff from SDR to AE is where a lot of good meetings go flat. Not because anyone did a bad job, but because the context lived in someone's head and never made it into the CRM.
+
+What the AE should see before the call, automatically:  
+→ Why this account was contacted (the signal)  
+→ What the prospect replied, in their own words  
+→ Who else from the company has engaged  
+→ Any objections already raised  
+→ What the prospect expects from the meeting
+
+All of this can be pulled into one note on the deal the moment the meeting is booked.
+
+It takes about an hour to build. It saves the first ten minutes of every sales call.
+
+Questions:  
+→ What's the one piece of context your AEs wish they had before a first call?  
+→ Does your handoff happen in the CRM, in Slack, or in someone's memory?
+
+#SalesOps #GTMEngineering #HubSpot #B2BSales #RevOps
+
+---
+
+### Webhooks explained simply
+
+*Scheduled on LinkedIn · Wed 2 Dec, 12:00 AM PKT*
+
+If you don't code, "webhook" sounds scarier than it is.
+
+Here's the simplest way I can explain it:
+
+Polling is checking your mailbox every 10 minutes to see if a letter came.  
+A webhook is the mail carrier ringing your doorbell the moment it arrives.
+
+In GTM terms:  
+→ Polling: your workflow asks HubSpot every 15 minutes, "any new leads?"  
+→ Webhook: HubSpot tells your workflow, "new lead, here it is" the second it happens
+
+Why it matters:  
+→ Speed. Leads get routed in seconds, not minutes.  
+→ Cost. You're not running a workflow 96 times a day to find nothing.  
+→ Simplicity. Fewer moving parts to break.
+
+When I connected Clay to n8n, a webhook was the easiest and safest way to pass every new lead along. No schedule, no missed records.
+
+The one thing to watch: webhooks can fire twice. Always check for duplicates before you create anything.
+
+Questions for the builders:  
+1. Which tool in your stack has the most frustrating webhook setup?  
+2. How do you handle a webhook that fires while your workflow is down?
+
+#Webhooks #n8n #Automation #GTMEngineering #NoCode
+
+---
+
+### Buying signals, ranked
+
+*Scheduled on LinkedIn · Wed 2 Dec, 6:00 AM PKT*
+
+Not every buying signal is worth an email.
+
+Here's how I'd rank the common ones, from strongest to weakest:
+
+1. A job post that describes the problem you solve.  
+The pain is written in their own words.
+
+2. A new sales or revenue leader in their first 90 days.  
+New leaders want quick wins and are still choosing their tools.
+
+3. A tech stack change that creates a gap.  
+They just switched CRM and nothing is connected yet.
+
+4. Rapid hiring in the team you serve.  
+More people means more process pain soon.
+
+5. Funding.  
+It shows they can buy. It doesn't show they need to.
+
+Funding is the signal everyone uses, which is exactly why it's the weakest. Every vendor emails the week after the announcement.
+
+The best signal is the one that tells you why now, not just who.
+
+A great conversation in my comments recently shaped this list. I'd love to keep it going:  
+→ Which signal has earned your team the most replies?  
+→ Is there a signal you stopped using because it looked good but never converted?
+
+#BuyingSignals #Outbound #GTMEngineering #ABM #Clay
+
+---
+
+### Handling replies
+
+*Scheduled on LinkedIn · Wed 2 Dec, 12:00 PM PKT*
+
+Outbound automation usually stops at the reply.
+
+Which is strange, because the reply is the only part that makes money.
+
+Interested replies sitting in a shared inbox for two days is one of the most common reasons outbound "doesn't work."
+
+A simple reply-handling system:  
+→ Every reply is sorted: interested, not now, wrong person, unsubscribe, out of office  
+→ Interested replies go to one named owner in Slack, with the full context  
+→ "Wrong person" replies trigger a lookup for the right contact  
+→ "Not now" replies get a follow-up task for the date they mentioned  
+→ Unsubscribes are removed from every campaign, everywhere, immediately
+
+AI is good at the sorting. A human should still write the answer to an interested reply.
+
+Speed matters here more than anywhere else in the funnel.
+
+Questions:  
+1. How fast does your team respond to an interested reply?  
+2. Who owns "wrong person, try my colleague" replies on your team? Or do they just get lost?
+
+#Outbound #ColdEmail #GTMEngineering #SalesOps #Automation
+
+---
+
+### CRM fields nobody fills in
+
+*Scheduled on LinkedIn · Wed 2 Dec, 6:00 PM PKT*
+
+Your CRM has 40 fields.  
+Your reps fill in 6.  
+Your reports depend on the other 34.
+
+That's why so many dashboards look confident and are completely wrong.
+
+The fix isn't "remind the reps." It never works for long.
+
+What works:  
+→ Delete fields nobody uses. Every field you remove is one less thing to forget.  
+→ Fill what you can automatically. Industry, headcount and location can come from enrichment, not a rep.  
+→ Make the important fields required only at the stage where they matter. Don't ask for budget on a first touch.  
+→ Set lifecycle stages with workflows, not by hand.  
+→ Audit monthly: which fields are empty on more than half of records?
+
+Good CRM data isn't about discipline. It's about design.
+
+Questions:  
+→ How many fields in your CRM do you think are actually used?  
+→ What's one field you'd delete tomorrow if you could?
+
+#CRM #HubSpot #RevOps #DataQuality #GTMEngineering
+
+---
+
+### Testing one thing at a time
+
+*Scheduled on LinkedIn · Thu 3 Dec, 12:00 AM PKT*
+
+"We changed the subject line, the first line, the offer and the CTA. Replies went up!"
+
+Great. Which change worked?
+
+Nobody knows. And next month, nobody can repeat it.
+
+Testing in outbound only teaches you something if you change one thing at a time.
+
+A simple way to test:  
+1. Pick one variable: subject line, opening line, offer or call to action.  
+2. Split the same list randomly into two groups.  
+3. Send both versions in the same week, from similar mailboxes.  
+4. Measure replies, and ideally meetings, not opens.  
+5. Only call a winner when the gap is clear, not when one version got 3 replies and the other got 2.
+
+Small lists make this harder. That's fine. Run the test longer instead of guessing sooner.
+
+The goal isn't one winning email. It's a team that learns something every month.
+
+Questions:  
+1. What's the most surprising result you've seen from a single A/B test?  
+2. How many replies do you wait for before you trust a result?
+
+#ABTesting #ColdEmail #Outbound #GTMEngineering #Growth
+
+---
+
+### Outbound on a small budget
+
+*Scheduled on LinkedIn · Thu 3 Dec, 6:00 AM PKT*
+
+You don't need a $2,000 a month tool stack to start outbound.
+
+If I had to build a lean setup for a small team, it would look like this:
+
+→ Leads: a focused list from LinkedIn and company websites, not a huge database export  
+→ Enrichment: one provider with a free or low-cost tier, used only on qualified leads  
+→ Automation: self-hosted n8n  
+→ CRM: HubSpot's free tier  
+→ Sending: a couple of separate domains, warmed up properly  
+→ Reporting: a Google Sheet that tracks replies and meetings each week
+
+The expensive part of outbound isn't the tools. It's a bad list, a burned domain or a sequence nobody tested.
+
+Start small. Prove one channel works. Then pay for the tools that remove your biggest bottleneck, not the ones with the best demo.
+
+Questions for you:  
+→ What's the one paid tool in your stack you'd never give up?  
+→ And which one could you cancel tomorrow without anyone noticing?
+
+#Outbound #Startups #GTMEngineering #n8n #HubSpot
+
+---
+
+### Follow-ups that don't annoy
+
+*Scheduled on LinkedIn · Thu 3 Dec, 12:00 PM PKT*
+
+Most replies don't come from the first email.
+
+But most follow-ups are just "bumping this to the top of your inbox."
+
+That's not a follow-up. That's a reminder that you have nothing new to say.
+
+What a useful follow-up does:  
+→ Adds something new: a short case study, a relevant stat, a different angle  
+→ Gets shorter each time  
+→ Makes replying easy: "Worth a look, or should I close the loop?"  
+→ Knows when to stop
+
+A sequence I like:  
+1. The reason you're writing, tied to a real signal  
+2. A different angle on the same problem  
+3. Proof: one line about a similar company  
+4. A short, polite close-out
+
+Four touches, spread over two to three weeks. Then stop, and wait for a new signal before writing again.
+
+Persistence works. Repetition doesn't.
+
+Questions:  
+1. How many follow-ups does your team send before stopping?  
+2. What's the best follow-up line that ever got you a reply?
+
+#FollowUp #ColdEmail #SalesTips #Outbound #GTMEngineering
+
+---
+
+### Email and LinkedIn together
+
+*Scheduled on LinkedIn · Thu 3 Dec, 6:00 PM PKT*
+
+Your email sequence and your LinkedIn outreach are probably talking to the same person.
+
+And they probably don't know about each other.
+
+So the prospect gets a connection request with a pitch, an email with the same pitch the same day, and a follow-up on both channels the next morning.
+
+That doesn't feel like persistence. It feels like being chased.
+
+How to coordinate the two:  
+→ One owner for every prospect, regardless of channel  
+→ If they reply on one channel, pause the other, automatically  
+→ Use LinkedIn to warm up (view, connect, engage with a post), then email with the real message  
+→ Log every touch in the CRM, so anyone can see the full history
+
+Multichannel works when the channels share a brain. Without that, it's just more noise.
+
+Questions:  
+→ Does a reply on LinkedIn pause your email sequence today?  
+→ Which channel gets you better replies in your market: email or LinkedIn?
+
+#MultichannelOutreach #LinkedInOutreach #ColdEmail #GTMEngineering #SalesOps
+
+---
+
+### Data goes stale
+
+*Scheduled on LinkedIn · Fri 4 Dec, 12:00 AM PKT*
+
+The lead list you bought six months ago isn't the same list anymore.
+
+People change jobs. Get promoted. Companies get acquired. Emails stop working.
+
+Contact data goes stale every single month, quietly. And outreach to stale data costs you twice: wasted effort, and bounces that hurt your domain.
+
+What I'd build to keep data fresh:  
+→ Re-verify emails before every campaign, not once at import  
+→ Watch for job changes on your best contacts. A champion who moves to a new company is one of the warmest leads you'll ever get.  
+→ Flag records that haven't been touched or updated in 6 months  
+→ Archive, don't delete, contacts that bounced, so they don't get re-imported later
+
+Fresh data isn't a cleanup project. It's a habit your system should run for you.
+
+Questions:  
+1. When did your team last re-verify the contacts in your CRM?  
+2. Do you track when a past champion changes companies?
+
+#DataQuality #CRM #Clay #GTMEngineering #RevOps
+
+---
+
+### Churn signals
+
+*Scheduled on LinkedIn · Fri 4 Dec, 6:00 AM PKT*
+
+Customers rarely cancel out of nowhere.
+
+They stop logging in.  
+Support tickets get angrier.  
+A payment fails and nobody follows up.  
+The champion who bought you leaves the company.
+
+The signals are there. They're just spread across four different tools.
+
+When I built a churn-prevention workflow, the data came from PostHog (product usage), Zendesk (support), Stripe (billing) and a Google Sheet. No single tool showed the full picture. Together, they did.
+
+What the workflow watches:  
+→ A drop in weekly active usage  
+→ Several tickets in a short period, or a frustrated tone  
+→ Failed payments or a downgrade  
+→ Key contacts going quiet
+
+When signals stack up, the account owner gets an alert before the renewal call, not after the cancellation email.
+
+Retention is GTM too. It's usually cheaper to keep a customer than to win a new one.
+
+Questions:  
+→ What's the earliest warning sign of churn you've seen in your product?  
+→ Who gets the alert on your team: success, sales, or nobody?
+
+#ChurnPrevention #CustomerSuccess #GTMEngineering #PostHog #Automation
+
+---
+
+### Which channel booked the meeting?
+
+*Scheduled on LinkedIn · Fri 4 Dec, 12:00 PM PKT*
+
+"Which channel booked this meeting?"
+
+Ask five people on a GTM team and you'll get five answers.
+
+Marketing says the webinar. Sales says the cold email. The SDR says LinkedIn. The founder says it was a referral.
+
+They might all be partly right.
+
+You don't need a perfect attribution model. You need an honest, simple one that everyone agrees on:  
+→ Record the first touch: how they first came in  
+→ Record the last touch before the meeting was booked  
+→ Ask on the booking form: "How did you hear about us?" Free text beats a dropdown.  
+→ Review monthly and look for patterns, not proof
+
+Self-reported answers are messy, but they often catch what tracking misses: podcasts, word of mouth, a post someone saw months ago.
+
+Good attribution isn't about credit. It's about knowing where to spend next month.
+
+Questions:  
+1. How does your team decide which channel gets credit for a meeting?  
+2. Have self-reported answers ever shown you a channel you weren't tracking at all?
+
+#Attribution #RevOps #Marketing #GTMEngineering #B2B
+
+---
+
+### Write the SOP
+
+*Scheduled on LinkedIn · Fri 4 Dec, 6:00 PM PKT*
+
+The best workflow you ever built is a risk if you're the only one who understands it.
+
+You go on holiday. It breaks. Nobody knows what it does, what it touches or how to turn it off.
+
+That's why every system I build ends with an SOP: a short written guide anyone on the team can follow.
+
+What a useful SOP covers:  
+→ What the workflow does, in one plain sentence  
+→ What triggers it, and how often it runs  
+→ Which tools and fields it reads and writes  
+→ What a failure looks like, and where to check  
+→ How to pause it safely  
+→ Who to ask if something looks wrong
+
+It doesn't need to be long. One page is usually enough.
+
+Automation without documentation isn't a system. It's a dependency on one person.
+
+Questions:  
+→ If your main automation broke tomorrow, could someone else on your team fix it?  
+→ Where does your team keep documentation so people actually read it?
+
+#SOP #Documentation #Automation #GTMEngineering #RevOps
+
+---
+
+### Mistakes from my first GTM builds
+
+*Scheduled on LinkedIn · Sat 5 Dec, 12:00 AM PKT*
+
+I've built 10 GTM systems so far. Here are the mistakes that taught me the most.
+
+1. I automated before I understood the process.  
+My first workflow moved data perfectly from one place to the wrong place.
+
+2. I trusted that "it ran" meant "it worked."  
+A workflow can finish with no errors and still do the wrong thing.
+
+3. I let a new import overwrite good data.  
+My first lead scoring version would have downgraded leads that were already scored.
+
+4. I didn't plan for failure.  
+Now every workflow decides in advance what happens when HubSpot or Lemlist is down: retry, flag, or skip.
+
+5. I built for me, not for the team.  
+If the people using it can't understand it, they won't trust it.
+
+Each mistake now has a rule in how I build. That's the most valuable part of the work.
+
+Questions for anyone who builds systems:  
+1. What's the mistake that taught you the most?  
+2. What's one rule you now follow on every build because of it?
+
+#GTMEngineering #LessonsLearned #Automation #n8n #BuildInPublic
