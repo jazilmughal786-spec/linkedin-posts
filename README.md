@@ -1276,3 +1276,316 @@ Questions for anyone who builds systems:
 2. What's one rule you now follow on every build because of it?
 
 #GTMEngineering #LessonsLearned #Automation #n8n #BuildInPublic
+
+---
+
+### Junk leads from the demo form
+
+*Scheduled on LinkedIn · Sat 5 Dec, 6:00 AM PKT*
+
+Your demo form is booking meetings your sales team doesn't want.
+
+Students. Competitors. Freelancers looking for a job. A one-person company that will never buy.
+
+Every one of them gets the same treatment as a real buyer: a calendar link, a reminder, 30 minutes of an AE's time.
+
+The problem isn't the form. It's that nothing checks who filled it in before a human spends time on them.
+
+The fix:  
+→ Enrich every submission the moment it arrives: company size, industry, role  
+→ Score it against your ICP in seconds  
+→ Good fit: show the calendar straight away  
+→ Unclear fit: send to an SDR to qualify first  
+→ Clear non-fit: send a helpful resource instead of a meeting  
+→ Never block a real buyer because enrichment failed. When data is missing, a human decides.
+
+Your best leads get booked faster. Your AEs stop losing hours to calls that were never going anywhere.
+
+Questions:  
+1. What share of your demo calls are with people who could never buy?  
+2. Do you route form leads by fit today, or does everyone get the same calendar link?
+
+#LeadQualification #GTMEngineering #RevOps #InboundMarketing #HubSpot
+
+---
+
+### Leads not matched to accounts
+
+*Scheduled on LinkedIn · Sat 5 Dec, 12:00 PM PKT*
+
+A VP at your target account downloads your guide.  
+Your AE has been working that account for two months.
+
+Nobody tells the AE.
+
+Why? Because the new lead was created as a loose contact with no company attached. In the CRM, it looks like a stranger.
+
+This is lead-to-account matching, and it's one of the most common quiet failures in a GTM stack.
+
+What goes wrong:  
+→ Leads arrive with a personal email, or a company name typed three different ways  
+→ The CRM creates a new company instead of matching the existing one  
+→ The account owner never sees the activity
+
+The fix:  
+1. Match on email domain first, not company name  
+2. Clean the domain: strip "www", subdomains and capital letters  
+3. For personal emails, enrich to find the company before matching  
+4. When a lead matches an owned account, notify that owner, not the round-robin queue  
+5. Review unmatched leads weekly. They show you where your rules have gaps.
+
+Your best signals often come from accounts you're already working. Make sure the right person sees them.
+
+Questions:  
+→ How do you match new leads to existing accounts today: by domain, by name, or by hand?  
+→ Have you ever found out a target account was engaging weeks after it happened?
+
+#RevOps #CRM #GTMEngineering #ABM #DataQuality
+
+---
+
+### Single-threaded deals
+
+*Scheduled on LinkedIn · Sat 5 Dec, 6:00 PM PKT*
+
+Your deal has one contact.  
+That contact goes on holiday.  
+Your deal goes quiet for three weeks.
+
+Or worse: they leave the company, and the deal disappears with them.
+
+Single-threaded deals are one of the biggest hidden risks in B2B sales. One person can say yes, but a whole buying group can say no.
+
+The fix is to plan for more than one thread from the start:  
+→ After the first meeting, map who else is involved: who uses it, who pays for it, who could block it  
+→ Find those people early. Enrichment can surface the likely names and roles in minutes.  
+→ Give each one a reason to care, written for their role, not a copy of the champion's pitch  
+→ Track the number of engaged contacts per deal in the CRM  
+→ Flag any late-stage deal with only one contact
+
+A simple rule I like: no deal moves to proposal with fewer than two engaged people.
+
+It's not about going around your champion. It's about making sure the deal survives if they're away.
+
+Questions:  
+1. How many contacts does a typical deal of yours have when it closes?  
+2. Have you lost a deal because your only contact left the company?
+
+#B2BSales #Multithreading #SalesStrategy #GTMEngineering #RevOps
+
+---
+
+### Meeting no-shows
+
+*Scheduled on LinkedIn · Sun 6 Dec, 12:00 AM PKT*
+
+Booking the meeting feels like the win.
+
+Then a third of them don't show up.
+
+No-shows waste the AE's time, mess up your forecasts and make outbound look worse than it is. And most teams treat them as bad luck.
+
+They're usually a process problem.
+
+Why people don't show:  
+→ The meeting was booked weeks out and they forgot why  
+→ They never got a clear reminder  
+→ They didn't know what they'd get from the call  
+→ Something came up and there was no easy way to move it
+
+The fix:  
+→ Send a confirmation right away that says what the call will cover, in one line  
+→ Remind them the day before and an hour before  
+→ Include one piece of value before the call: a short insight about their company or a relevant example  
+→ Make rescheduling one click, so "can't make it" doesn't become "ghosted"  
+→ When someone doesn't show, follow up within the hour with a new link, not a guilt trip
+
+Track show rate as its own number. It tells you more about your booking process than your booking count does.
+
+Questions:  
+→ What's your team's show rate on first meetings?  
+→ What's the one thing that improved it most for you?
+
+#SalesProcess #Meetings #GTMEngineering #SalesOps #Outbound
+
+---
+
+### Workflows that fail silently
+
+*Scheduled on LinkedIn · Sun 6 Dec, 6:00 AM PKT*
+
+The scariest workflow isn't the one that breaks loudly.
+
+It's the one that stops working and nobody notices.
+
+An API key expires. A field gets renamed in the CRM. A webhook stops firing. The workflow doesn't crash. It just quietly does nothing, or does the wrong thing, for days.
+
+By the time someone asks "why haven't we had any new leads this week?", the damage is done.
+
+The fix is to monitor your automations the way engineers monitor software:  
+→ Send every error to one Slack channel, not to an inbox nobody reads  
+→ Alert on silence too. If a workflow that usually runs 50 times a day runs zero times, that's an alert.  
+→ Log every run: what came in, what went out, what was skipped  
+→ Check the output, not just the run. "Finished with no errors" doesn't mean "did the right thing."  
+→ Give every workflow a named owner
+
+Building the workflow is half the job. Knowing when it fails is the other half.
+
+Questions:  
+1. How would you find out today if your main lead workflow stopped running?  
+2. What's the longest a broken automation went unnoticed on your team?
+
+#Automation #n8n #Monitoring #GTMEngineering #RevOps
+
+---
+
+### Closed-lost deals left to rot
+
+*Scheduled on LinkedIn · Sun 6 Dec, 12:00 PM PKT*
+
+Your CRM is full of people who already said "not right now."
+
+Closed-lost deals. Prospects who liked the demo but had no budget. Companies that chose a competitor six months ago.
+
+Most teams mark them lost and never look again. Then they spend money finding brand-new leads who've never heard of them.
+
+The problem: "lost" usually means "lost for now," but nothing in the system treats it that way.
+
+The fix: a simple re-engagement system.  
+→ Always record why the deal was lost: timing, budget, competitor, no decision  
+→ Set a follow-up date based on the reason. Timing: 3 months. Budget: the next financial year. Competitor: near their contract renewal.  
+→ Watch for signals on lost accounts: a new leader, new funding, a job post for the problem you solve  
+→ When the date arrives or a signal fires, alert the original owner with the full history  
+→ Reach out with what's changed, not "just checking in"
+
+These people already know you. That's the warmest outbound you'll ever send.
+
+Questions:  
+→ Does your team have a process for closed-lost deals, or do they just sit there?  
+→ What's the most common reason your deals are lost?
+
+#ClosedLost #SalesStrategy #CRM #GTMEngineering #HubSpot
+
+---
+
+### Event leads that go cold
+
+*Scheduled on LinkedIn · Sun 6 Dec, 6:00 PM PKT*
+
+Your team spent thousands on a conference.
+
+They came back with 300 badge scans.
+
+Two weeks later, the list is still sitting in a spreadsheet on someone's laptop. By the time anyone follows up, nobody remembers the conversation.
+
+Event leads go cold faster than almost any other lead. And they're expensive.
+
+The problem is that event follow-up is treated as a task for "after the event," when everyone is tired and catching up on everything else.
+
+The fix: build the follow-up before you go.  
+→ Prepare the sequence and the CRM import before the event starts  
+→ Tag each scan on the day: hot, warm, or just a scan  
+→ Add a one-line note about the conversation while it's fresh  
+→ Import every evening, not at the end of the week  
+→ Hot leads get a personal message within 24 hours that mentions what you talked about  
+→ Everyone else gets a useful follow-up, not "great to meet you at the booth"
+
+The event is the easy part. The 48 hours after it decide whether it paid off.
+
+Questions:  
+1. How long does it take your team to follow up after an event?  
+2. What's the best event follow-up you've ever received?
+
+#EventMarketing #FieldMarketing #GTMEngineering #LeadGeneration #B2B
+
+---
+
+### Sales and marketing disagree on what a lead is
+
+*Scheduled on LinkedIn · Mon 7 Dec, 12:00 AM PKT*
+
+Marketing says: "We sent you 200 leads this month."  
+Sales says: "We got maybe 10 real ones."
+
+They're both telling the truth. They're just using different definitions of "lead."
+
+This argument happens in almost every company, and it's not a people problem. It's a definitions problem.
+
+The fix is a written agreement both teams sign off on:  
+→ What counts as a qualified lead, in specific terms: role, company size, action taken  
+→ What happens when a lead qualifies: who gets it, and how fast they respond  
+→ What sales does when a lead isn't ready: send it back with a reason, not just ignore it  
+→ What gets measured: leads that turned into meetings and pipeline, not lead volume  
+→ A monthly review of leads sales rejected, and why
+
+Then build the definitions into the CRM, so the system decides what "qualified" means, not someone's mood that day.
+
+When both teams use the same definition, the argument becomes a conversation about how to improve.
+
+Questions:  
+→ Does your team have a written definition of a qualified lead?  
+→ When sales rejects a lead, does marketing find out why?
+
+#SalesAndMarketing #RevOps #LeadQualification #GTMEngineering #B2B
+
+---
+
+### Tool sprawl
+
+*Scheduled on LinkedIn · Mon 7 Dec, 6:00 AM PKT*
+
+Most GTM teams don't have too few tools.
+
+They have too many.
+
+Three enrichment providers. Two sequencing tools. A data tool someone signed up for last year and nobody remembers why. Every tool has its own copy of the data, and none of them agree.
+
+Tool sprawl costs more than the subscriptions:  
+→ Data gets out of sync between systems  
+→ Nobody knows which tool is the source of truth  
+→ Every new hire has to learn ten logins  
+→ Workflows break when one tool changes and the others don't
+
+The fix: a simple stack audit, once a quarter.  
+1. List every tool, what it costs and who owns it  
+2. Write the one job each tool does  
+3. Find the overlaps: two tools doing the same job  
+4. Check usage: when was it last used, and by whom?  
+5. For each overlap, keep the tool that connects best to your CRM, and cancel the rest
+
+A smaller stack that's well connected beats a big stack that's half used.
+
+Questions:  
+1. How many tools are in your GTM stack right now?  
+2. Which tool would you cancel first if you had to cut one today?
+
+#TechStack #RevOps #GTMEngineering #SalesOps #Startups
+
+---
+
+### Website visits nobody acts on
+
+*Scheduled on LinkedIn · Mon 7 Dec, 12:00 PM PKT*
+
+Someone from your target account visited your pricing page three times this week.
+
+Your team found out a month later. Or never.
+
+Website visits are one of the strongest signs of interest you have, and most teams do nothing with them. The data sits in an analytics dashboard that nobody in sales opens.
+
+The problem isn't missing data. It's that the signal never reaches a person who can act on it.
+
+The fix:  
+→ Identify which companies are visiting, using a visitor identification tool  
+→ Focus on high-intent pages: pricing, case studies, integrations. A single blog visit means very little.  
+→ Match the company to your CRM. Is it a target account? An open deal? A customer?  
+→ Send the alert to the account owner with context: which pages, how often, how recently  
+→ Respond with something relevant, never "I saw you were on our website." That feels like being watched.
+
+Use the visit to decide who to reach out to and when, not what to say about it.
+
+Questions:  
+→ Does your sales team see website visits from target accounts today?  
+→ Where do you draw the line between a helpful signal and being creepy?
+
+#IntentData #ABM #GTMEngineering #Outbound #RevOps
